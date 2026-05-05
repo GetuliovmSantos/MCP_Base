@@ -1,0 +1,16 @@
+[
+  {
+    "matricula": "2026001",
+    "nome": "Ana Carolina Souza",
+    "curso": "Análise e Desenvolvimento de Sistemas",
+    "email": "ana.souza@estacio.br",
+    "ativo": true
+  },
+  {
+    "matricula": "202602065568",
+    "nome": "Isaura Duarte Gadelha",
+    "curso": "Análise e Desenvolvimento de Sistemas",
+    "email": "isaura.gadelha@gmail.com",
+    "ativo": true
+  }
+]
